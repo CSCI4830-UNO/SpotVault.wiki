@@ -23,3 +23,20 @@ Scheduling conflicts due to work and class schedules
 
 Uncertainty around hosting vs local storage
 - Decision made to start with local storage and expand later if needed
+
+IN RETROSPECT:
+What Went Well:
+
+Team quickly aligned on project idea and scope
+Communication through Discord was effective
+Core functionality implemented early
+Flexibility in task assignments helped accommodate schedules
+
+What Didn’t Go Well:
+Scheduling full-team meetings was sometimes difficult
+Some tasks took longer than expected due to unfamiliar tools
+
+Improvements for Next Sprint:
+Better upfront task breakdown
+More frequent asynchronous updates
+Clearer ownership of individual features
